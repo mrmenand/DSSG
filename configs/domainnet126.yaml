@@ -1,0 +1,41 @@
+# datasets
+datasets: MiniDomainnet
+num_class: 126
+data_dir: /root/MiniDomainnet
+
+# Backbone
+#model_name: RN50
+model_name: ViT-B/16
+
+# Optimizer related
+lr: 1.5e-6
+weight_decay: 5e-4
+momentum: 0.9
+label_smoothing: 0.1
+batch_size: 32
+
+
+# Loss related
+lambda1: 0.25
+lambda2: 0.025
+
+lambda3: 0.4
+alpha: 0.2
+beta: 0.3
+
+
+# scheduler related
+scheduler: True
+lr_gamma: 0.0003
+lr_decay: 0.75
+multiple_lr_classifier: 1000
+
+# Training related
+max_epoch: 10
+eval_freq: 1
+
+# Others
+seed: 2024
+num_workers: 16
+
+fuse_mode: True
